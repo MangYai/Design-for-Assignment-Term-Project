@@ -1,28 +1,209 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KMUTNB REGISTER</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Kanit:wght@400;500;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบรับสมัครนักศึกษาใหม่ | มจพ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <header>
-        <img src="image/logo_KMUTNB.png" width="100px" height="100px">
-        <div class="title">
-            <h3>รับสมัครนักศึกษาใหม่</h3>
-            <h5>KMUTNB PRACHINBURI Admissions</h5>
-            <h6>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ วิทยาเขตปราจีนบุรี</h6>
+<body class="kmutnb-theme">
+  <div class="institution-bar">
+    <div class="container institution-bar__inner">
+      <span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span>
+      <div>
+        <a href="#contact">ติดต่อรับสมัคร</a>
+        <a href="#">คู่มือผู้สมัคร</a><a href="#">FAQ</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="institution-header">
+    <div class="container institution-header__main">
+      <a class="institution-brand" href="index.html">
+        <img class="institution-logo" src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรามหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ">
+        <span><strong>ระบบรับสมัครนักศึกษาใหม่ มจพ.</strong>
+          <small>KMUTNB Admission · Undergraduate Admissions</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="login.html">เข้าสู่ระบบ</a>
+        <a class="btn btn-primary" href="register.html">สร้างบัญชีผู้สมัคร</a>
+      </div>
+    </div>
+    <nav class="institution-nav">
+      <div class="container institution-nav__inner">
+        <a class="active" href="index.html">หน้ารับสมัคร</a>
+        <a href="programs.html">หลักสูตรที่เปิดรับ</a>
+        <a href="#schedule">รอบและกำหนดการ</a>
+        <a href="#steps">ขั้นตอนการสมัคร</a>
+        <a href="status.html">ตรวจสอบสถานะ</a>
+        <a href="result.html">ประกาศผล</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="campus-masthead">
+      <div class="campus-masthead__photo" aria-hidden="true"></div>
+      <div class="campus-masthead__overlay"></div>
+      <div class="container campus-masthead__content">
+        <div class="admission-title-block">
+          <span class="academic-year">ADMISSION 2570</span>
+          <h1>รับสมัครนักศึกษาใหม่<br>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</h1>
+          <p>ค้นหาหลักสูตร ตรวจสอบคุณสมบัติ ยื่นใบสมัคร อัปโหลดเอกสาร และติดตามผลได้จากระบบเดียว</p>
         </div>
-        <nav class="main-nav">
-            <a href="index.html" class="active">หน้าแรก</a>
-            <a href="major.html">เลือกสาขาวิชา</a>
-            <a href="#">ตารางคณะ/สาขา</a>
-            <a href="#">สมัครเรียน</a>
-            <a href="#">ตรวจสอบสถานะ</a>
-        </nav>
-    </header>
+        <div class="masthead-status-card">
+          <span class="status-dot-live"></span>
+          <small>สถานะระบบรับสมัคร</small>
+          <strong>รอบ Portfolio เปิดรับสมัคร</strong>
+          <span>ตัวอย่างกำหนดการ 1 ก.ย. - 31 ต.ค. 2569</span>
+          <a href="programs.html">ดูสาขาที่เปิดรับ →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-ribbon">
+      <div class="container service-ribbon__grid">
+        <a href="programs.html"><span>01</span><strong>ค้นหาหลักสูตร</strong><small>คณะ · สาขา · วิทยาเขต</small></a>
+        <a href="register.html"><span>02</span><strong>ลงทะเบียนผู้สมัคร</strong><small>สร้างบัญชีเพื่อยื่นใบสมัคร</small></a>
+        <a href="dashboard.html"><span>03</span><strong>ศูนย์ข้อมูลผู้สมัคร</strong><small>จัดการใบสมัครและเอกสาร</small></a>
+        <a href="status.html"><span>04</span><strong>ตรวจสอบสถานะ</strong><small>เอกสาร · ชำระเงิน · ผลสมัคร</small></a>
+      </div>
+    </section>
+
+    <div class="container portal-shell">
+      <section class="portal-main-column">
+        <div class="section-heading" id="schedule">
+          <div><span class="section-kicker">ADMISSION CYCLE</span>
+          <h2>รอบการรับสมัครที่เปิดให้ดำเนินการ</h2></div><a href="programs.html">ดูหลักสูตรทั้งหมด</a>
+        </div>
+        <div class="admission-table-wrap">
+          <table class="admission-table">
+            <thead><tr><th>รอบรับสมัคร</th>
+              <th>กลุ่มผู้สมัคร</th>
+              <th>ช่วงรับสมัคร</th>
+              <th>สถานะ</th>
+              <th></th></tr>
+            </thead>
+            <tbody>
+              <tr class="is-open">
+                <td><strong>รอบที่ 1</strong><span>Portfolio</span></td>
+                <td>ผู้มีผลงาน / คุณสมบัติตามโครงการ</td><td>1 ก.ย. - 31 ต.ค. 2569</td>
+                <td><span class="status-pill open">กำลังเปิดรับ</span></td>
+                <td><a class="table-action" href="programs.html">เลือกสาขา</a></td>
+              </tr>
+              <tr><td><strong>รอบที่ 2</strong><span>Quota</span></td>
+                <td>พื้นที่ / โรงเรียนเครือข่าย / โครงการเฉพาะ</td><td>พ.ย. - ธ.ค. 2569</td>
+                <td><span class="status-pill soon">เตรียมเปิดรับ</span></td>
+                <td><a class="table-action muted" href="programs.html">ดูรายละเอียด</a></td>
+              </tr>
+              <tr><td><strong>รอบที่ 3</strong><span>Admission</span></td>
+                <td>ตามเกณฑ์คะแนนที่กำหนด</td><td>ตามประกาศ TCAS</td>
+                <td><span class="status-pill closed">ยังไม่เปิด</span></td>
+                <td><span class="table-action muted">—</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section-heading" id="steps">
+          <div><span class="section-kicker">APPLICATION PROCESS</span>
+            <h2>ขั้นตอนการสมัคร</h2></div><span class="section-note">ดำเนินการตามลำดับ 1-6</span></div>
+        <div class="official-process">
+          <div><span>1</span><strong>สร้างบัญชี</strong><small>ยืนยันอีเมลและข้อมูลผู้สมัคร</small></div>
+          <div><span>2</span><strong>เลือกหลักสูตร</strong><small>อ่านคุณสมบัติก่อนยื่นสมัคร</small></div>
+          <div><span>3</span><strong>กรอกใบสมัคร</strong><small>ข้อมูลส่วนตัวและการศึกษา</small></div>
+          <div><span>4</span><strong>ส่งเอกสาร</strong><small>Transcript / Portfolio / หลักฐาน</small></div>
+          <div><span>5</span><strong>ชำระค่าธรรมเนียม</strong><small>ตรวจสอบยอดและสถานะชำระ</small></div>
+          <div><span>6</span><strong>ติดตามผล</strong><small>สัมภาษณ์และประกาศผล</small></div>
+        </div>
+
+        <div class="section-heading">
+          <div><span class="section-kicker">ANNOUNCEMENTS</span>
+            <h2>ประกาศสำหรับผู้สมัคร</h2></div><a href="#">ดูประกาศทั้งหมด</a>
+          </div>
+        <div class="bulletin-board">
+          <article><time>31 ส.ค. 2569</time>
+            <div><span class="bulletin-tag">ประกาศรับสมัคร</span>
+              <h3>กำหนดการรับสมัครนักศึกษาใหม่ ปีการศึกษา 2570</h3>
+              <p>ตรวจสอบวันเปิดระบบ วันปิดรับสมัคร และกำหนดการประกาศผลของแต่ละโครงการ</p>
+            </div>
+            <a href="#">PDF</a>
+          </article>
+          <article>
+            <time>28 ส.ค. 2569</time>
+            <div><span class="bulletin-tag light">คู่มือ</span>
+              <h3>คู่มือการใช้งานระบบสำหรับผู้สมัครใหม่</h3>
+              <p>ตั้งแต่สร้างบัญชี เลือกหลักสูตร ไปจนถึงตรวจสอบสถานะใบสมัคร</p>
+            </div>
+            <a href="#">อ่าน</a>
+          </article>
+          <article>
+            <time>25 ส.ค. 2569</time>
+            <div><span class="bulletin-tag light">เอกสาร</span>
+              <h3>รายการเอกสารที่ใช้ประกอบการสมัครรอบ Portfolio</h3>
+              <p>เตรียมไฟล์ให้ครบก่อนเริ่มกรอกใบสมัครเพื่อลดข้อผิดพลาด</p>
+            </div>
+            <a href="#">อ่าน</a>
+          </article>
+        </div>
+      </section>
+
+      <aside class="portal-side-column">
+        <section class="applicant-login-box">
+          <div class="box-title"><span>APPLICANT</span>
+            <h3>สำหรับผู้สมัครที่มีบัญชีแล้ว</h3>
+          </div>
+          <p>เข้าสู่ระบบเพื่อดูใบสมัครล่าสุด เอกสารที่ต้องแก้ไข ยอดชำระ และผลการสมัคร</p>
+          <a class="btn btn-primary btn-block" href="login.html">เข้าสู่ศูนย์ข้อมูลผู้สมัคร</a>
+          <a class="text-link-center" href="register.html">ยังไม่มีบัญชี? ลงทะเบียนผู้สมัคร</a>
+        </section>
+
+        <section class="deadline-box">
+          <div class="box-title"><span>IMPORTANT DATES</span><h3>กำหนดการสำคัญ</h3></div>
+          <div class="deadline-line"><strong>31</strong><span>ต.ค.<small>ปิดรับสมัคร 23:59 น.</small></span></div>
+          <div class="deadline-line"><strong>05</strong><span>พ.ย.<small>วันสุดท้ายแก้ไขเอกสาร</small></span></div>
+          <div class="deadline-line"><strong>20</strong><span>พ.ย.<small>ประกาศผู้มีสิทธิ์สัมภาษณ์</small></span></div>
+          <a href="status.html">ตรวจสอบสถานะของฉัน →</a>
+        </section>
+
+        <section class="campus-box">
+          <div class="box-title"><span>KMUTNB CAMPUS</span><h3>เลือกดูตามวิทยาเขต</h3></div>
+          <a href="programs.html">มจพ. กรุงเทพมหานคร <span>→</span></a>
+          <a href="programs.html">มจพ. ปราจีนบุรี <span>→</span></a>
+          <a href="programs.html">มจพ. ระยอง <span>→</span></a>
+        </section>
+
+        <div class="prototype-note"><strong>Front-end</strong>
+          <p>UI testing</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="institution-footer" id="contact">
+    <div class="container institution-footer__grid">
+      <div class="footer-brand">
+        <img src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรา มจพ."><div>
+          <strong>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</strong><span>King Mongkut's University of Technology North Bangkok</span>
+        </div>
+      </div>
+      <div><strong>ระบบรับสมัคร</strong>
+        <a href="programs.html">หลักสูตรที่เปิดรับ</a>
+        <a href="#steps">ขั้นตอนการสมัคร</a>
+        <a href="status.html">ตรวจสอบสถานะ</a>
+      </div>
+      <div><strong>ติดต่อ มจพ.</strong>
+        <span>1518 ถนนประชาราษฎร์ 1 แขวงวงศ์สว่าง เขตบางซื่อ กรุงเทพฯ 10800</span>
+        <span>โทร. 02-555-2000</span>
+      </div>
+    </div>
+    <div class="container institution-footer__bottom">
+      <span>Prototype UI · HTML / CSS</span>
+      <a href="admin.html">Staff Console (Demo)</a>
+    </div>
+  </footer>
+
 </body>
 </html>

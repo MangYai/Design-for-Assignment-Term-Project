@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Console (Demo) | KMUTNB Admission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kmutnb-theme staff-console-body">
+  <div class="institution-bar">
+    <div class="container institution-bar__inner"><span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ · ระบบเจ้าหน้าที่รับสมัคร</span>
+      <div>
+        <a href="index.html">เว็บไซต์รับสมัคร</a>
+        <a href="dashboard.html">มุมผู้สมัคร</a>
+      </div>
+    </div>
+  </div>
+  <header class="institution-header staff-header">
+    <div class="container institution-header__main">
+      <a class="institution-brand" href="admin.html">
+        <img class="institution-logo" src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรา มจพ.">
+        <span><strong>Admission Staff Console</strong><small>ต้นแบบระบบตรวจสอบใบสมัครและเอกสาร</small></span>
+      </a>
+      <div class="staff-user">
+        <span>DEMO STAFF</span><strong>เจ้าหน้าที่รับสมัคร</strong></div>
+    </div>
+  </header>
+
+  <main class="page staff-page">
+    <div class="container">
+    <div class="staff-title-row">
+      <div><span class="section-kicker">ADMISSION OPERATIONS</span>
+        <h1>ศูนย์จัดการผู้สมัคร</h1>
+        <p>ตรวจใบสมัคร เอกสาร และอัปเดตสถานะและหมายเหตุที่จะแสดงกลับไปยังศูนย์ข้อมูลผู้สมัคร</p></div>
+        <span class="demo-ribbon">Front-end Demo</span></div>
+
+    <section class="staff-metrics">
+      <article>
+        <span>ผู้สมัครในรายการ</span><strong>5</strong><small>รวมข้อมูลตัวอย่างและรายการที่เชื่อมกัน</small>
+      </article>
+      <article>
+        <span>รอตรวจเอกสาร</span><strong>1</strong><small>ต้องดำเนินการ</small>
+      </article>
+      <article>
+        <span>ขอแก้ไขเอกสาร</span><strong>2</strong><small>รอผู้สมัครอัปโหลดใหม่</small>
+      </article>
+      <article>
+        <span>ชำระเงินแล้ว</span><strong>1</strong><small>พร้อมขั้นตอนถัดไป</small>
+      </article>
+    </section>
+
+    <div class="staff-workspace">
+      <section class="panel staff-list-panel">
+        <div class="panel-head staff-filter-head">
+          <div>
+            <h2>รายการใบสมัคร</h2>
+            <p>รายการแรกจะเชื่อมกับใบสมัครที่ผู้สมัครสร้างในเซสชันทดลองนี้</p></div>
+          <div class="staff-filters">
+            <input type="search" placeholder="ค้นหาเลขที่ใบสมัคร / ชื่อ / สาขา">
+            <select>
+              <option value="all">ทุกสถานะ</option>
+              <option>รอตรวจสอบเอกสาร</option>
+              <option>ต้องแก้ไขเอกสาร</option>
+              <option>เอกสารผ่านการตรวจสอบ</option>
+              <option>ชำระค่าธรรมเนียมแล้ว</option>
+            </select>
+          </div>
+        </div>
+        <div class="panel-body staff-table-wrap">
+          <table class="staff-table">
+            <thead>
+              <tr><th>เลขที่ใบสมัคร</th>
+                <th>ผู้สมัคร</th>
+                <th>หลักสูตร</th>
+                <th>สถานะ</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr><td>
+              <strong>KMUTNB-2570-104988</strong>
+              <small class="linked-record">เชื่อมกับ ศูนย์ข้อมูลผู้สมัคร</small></td>
+              <td>ธนภัทร ใจดี</td><td>วิศวกรรมคอมพิวเตอร์</td>
+              <td><span class="review-pill revision">ต้องแก้ไขเอกสาร</span></td>
+              <td><button class="btn btn-secondary btn-small" type="button">ตรวจสอบ</button>
+              </td></tr>
+            <tr><td>
+              <strong>KMUTNB-2570-104921</strong>
+              <small class="linked-record">เชื่อมกับ ศูนย์ข้อมูลผู้สมัคร</small></td>
+              <td>กิตติพงศ์ วัฒนชัย</td><td>วิศวกรรมเครื่องกล</td><td><span class="review-pill pending">รอตรวจสอบเอกสาร</span></td><td><button class="btn btn-secondary btn-small" type="button">ตรวจสอบ</button></td></tr>
+            <tr><td>
+              <strong>KMUTNB-2570-104876</strong>
+              <small class="linked-record">เชื่อมกับ ศูนย์ข้อมูลผู้สมัคร</small></td>
+              <td>พิชญา อินทร์แก้ว</td><td>วิทยาการคอมพิวเตอร์</td><td><span class="review-pill approved">เอกสารผ่านการตรวจสอบ</span></td><td><button class="btn btn-secondary btn-small" type="button">ตรวจสอบ</button></td></tr>
+            <tr><td>
+              <strong>KMUTNB-2570-104803</strong>
+              <small class="linked-record">เชื่อมกับ ศูนย์ข้อมูลผู้สมัคร</small></td>
+              <td>ณัฐวดี ศรีสุข</td><td>ออกแบบภายใน</td><td><span class="review-pill revision">ต้องแก้ไขเอกสาร</span></td><td><button class="btn btn-secondary btn-small" type="button">ตรวจสอบ</button></td></tr>
+            <tr><td>
+              <strong>KMUTNB-2570-104755</strong>
+              <small class="linked-record">เชื่อมกับ ศูนย์ข้อมูลผู้สมัคร</small></td>
+              <td>ธนภัทร สุวรรณ</td><td>เทคโนโลยีสารสนเทศ</td><td><span class="review-pill paid">ชำระค่าธรรมเนียมแล้ว</span></td><td><button class="btn btn-secondary btn-small" type="button">ตรวจสอบ</button></td></tr>
+          </tbody></table>
+        </div>
+      </section>
+
+      <aside class="panel staff-review-panel">
+        <div class="panel-head">
+          <div>
+            <h2>ตรวจสอบใบสมัคร</h2>
+            <p>เลขที่ใบสมัคร: KMUTNB-2570-104988</p>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="review-person">
+            <small>เลขที่ใบสมัคร</small>
+            <strong>KMUTNB-2570-104988</strong><span>สมชาย ใจพัง</span>
+            <em>วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมสารสนเทศและเครือข่าย</em></div>
+          <div class="field admin-status-field">
+            <label>สถานะใบสมัคร</label>
+            <select>
+              <option>รอตรวจสอบเอกสาร</option>
+              <option selected>ต้องแก้ไขเอกสาร</option>
+              <option>เอกสารผ่านการตรวจสอบ</option>
+              <option>ชำระค่าธรรมเนียมแล้ว</option>
+            </select>
+          </div>
+          <button class="btn btn-primary btn-block" type="button">บันทึกสถานะใบสมัคร</button>
+          <div class="admin-note-v5">
+            <label>หมายเหตุถึงผู้สมัคร</label>
+            <textarea placeholder="เช่น กรุณาอัปโหลด Transcript ฉบับที่เห็นชื่อและผลการเรียนชัดเจน">กรุณาอัปโหลด Portfolio ฉบับใหม่ที่เห็นผลงานชัดเจนและไฟล์ไม่เกิน 10 MB</textarea>
+            <button class="btn btn-secondary btn-block" type="button">ส่งหมายเหตุถึงผู้สมัคร</button>
+          </div>
+          <a class="btn btn-link btn-block" href="application-summary.html">เปิดสรุปใบสมัครฉบับเต็ม →</a>
+          <div class="admin-doc-title">
+            <strong>ตรวจเอกสาร</strong>
+            <span>ผลตรวจจะแสดงในศูนย์ข้อมูลผู้สมัคร</span>
+          </div>
+          <div class="admin-doc-review-list">
+            <div class="admin-doc-row">
+              <div><strong>สำเนาบัตรประชาชน</strong>
+                <small>idcard_somchai.pdf</small>
+              </div>
+              <span class="review-pill approved">ผ่าน</span>
+              <div class="admin-doc-actions">
+                <button type="button">ผ่าน</button>
+                <button type="button">ให้แก้ไข</button>
+              </div>
+            </div>
+            <div class="admin-doc-row">
+              <div><strong>Transcript</strong>
+                <small>transcript_somchai.pdf</small>
+              </div>
+              <span class="review-pill approved">ผ่าน</span>
+              <div class="admin-doc-actions">
+                <button type="button">ผ่าน</button>
+                <button type="button">ให้แก้ไข</button>
+              </div>
+            </div>
+            <div class="admin-doc-row">
+              <div><strong>Portfolio</strong>
+                <small>portfolio_somchai.pdf</small>
+              </div>
+              <span class="review-pill revision">แก้ไข</span>
+              <div class="admin-doc-actions">
+                <button type="button">ผ่าน</button>
+                <button type="button">ให้แก้ไข</button>
+              </div>
+            </div>
+            <div class="admin-doc-row">
+              <div><strong>รูปถ่ายผู้สมัคร</strong>
+                <small>photo_somchai.jpg</small>
+              </div>
+              <span class="review-pill pending">รอตรวจ</span>
+              <div class="admin-doc-actions">
+                <button type="button">ผ่าน</button>
+                <button type="button">ให้แก้ไข</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="panel staff-log-panel">
+      <div class="panel-head">
+        <div>
+          <h2>บันทึกการดำเนินการของเจ้าหน้าที่</h2>
+          <p>รายการที่เปลี่ยนจากหน้า Staff Console</p>
+        </div>
+      </div>
+      <div class="panel-body activity-timeline">
+        <div class="activity-item">
+          <span class="activity-dot admin"></span>
+          <div>
+            <strong>ส่งหมายเหตุถึงผู้สมัคร</strong>
+            <p>KMUTNB-2570-104988 · กรุณาอัปโหลด Portfolio ฉบับใหม่</p>
+            <time>16 ก.ย. 2569 · 10:11</time>
+          </div>
+        </div>
+        <div class="activity-item">
+          <span class="activity-dot admin"></span>
+          <div>
+            <strong>ตรวจเอกสาร</strong>
+            <p>KMUTNB-2570-104988 · Portfolio → ขอแก้ไข</p>
+            <time>16 ก.ย. 2569 · 10:10</time>
+          </div>
+        </div>
+        <div class="activity-item">
+          <span class="activity-dot admin"></span>
+          <div>
+            <strong>ตรวจเอกสาร</strong>
+            <p>KMUTNB-2570-104988 · Transcript → ตรวจผ่าน</p>
+            <time>16 ก.ย. 2569 · 10:07</time>
+          </div>
+        </div>
+        <div class="activity-item">
+          <span class="activity-dot admin"></span>
+          <div>
+            <strong>ตรวจเอกสาร</strong>
+            <p>KMUTNB-2570-104988 · สำเนาบัตรประชาชน → ตรวจผ่าน</p>
+            <time>16 ก.ย. 2569 · 10:05</time>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div></main>
+
+</body>
+</html>

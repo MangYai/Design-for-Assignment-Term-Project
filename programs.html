@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หลักสูตรที่เปิดรับ | มจพ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kmutnb-theme">
+  <div class="institution-bar">
+    <div class="container institution-bar__inner">
+      <span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span>
+      <div>
+        <a href="index.html#contact">ติดต่อรับสมัคร</a>
+        <a href="#">คู่มือผู้สมัคร</a>
+      </div>
+    </div>
+  </div>
+  <header class="institution-header">
+    <div class="container institution-header__main">
+      <a class="institution-brand" href="index.html">
+        <img class="institution-logo" src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรา มจพ.">
+        <span>
+          <strong>ระบบรับสมัครนักศึกษาใหม่ มจพ.</strong>
+          <small>KMUTNB Admission · Undergraduate Admissions</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="login.html">เข้าสู่ระบบ</a>
+        <a class="btn btn-primary" href="register.html">สร้างบัญชีผู้สมัคร</a>
+      </div>
+    </div>
+    <nav class="institution-nav">
+      <div class="container institution-nav__inner">
+        <a href="index.html">หน้ารับสมัคร</a>
+        <a class="active" href="programs.html">หลักสูตรที่เปิดรับ</a>
+        <a href="index.html#schedule">รอบและกำหนดการ</a>
+        <a href="index.html#steps">ขั้นตอนการสมัคร</a>
+        <a href="status.html">ตรวจสอบสถานะ</a>
+        <a href="result.html">ประกาศผล</a>
+      </div>
+    </nav>
+  </header>
+  <main class="page">
+    <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">หน้ารับสมัคร</a><span>></span><span>หลักสูตรที่เปิดรับ</span></div>
+    <section class="page-header institutional-page-head">
+      <span class="section-kicker">PROGRAM SEARCH</span>
+      <h1>ค้นหาหลักสูตรที่เปิดรับสมัคร</h1>
+      <p>เลือกคณะและวิทยาเขต จากนั้นเปิดหน้ารายละเอียดเพื่ออ่านคุณสมบัติและเอกสารก่อนยื่นสมัคร</p>
+    </section>
+    <div class="filter-layout">
+      <aside class="panel filter-panel">
+        <div class="panel-head">
+          <div>
+            <h3>ตัวกรองหลักสูตร</h3>
+            <p>ต้นแบบปีการศึกษา 2570</p>
+          </div>
+        </div>
+        <div class="filter-section">
+          <div class="field">
+            <label for="programSearch">ค้นหาชื่อสาขา / คณะ</label>
+            <input id="programSearch" type="search" placeholder="เช่น คอมพิวเตอร์, วิศวกรรม">
+          </div>
+        </div>
+        <div class="filter-section">
+          <div class="field">
+            <label for="facultyFilter">คณะ</label>
+            <select id="facultyFilter">
+              <option value="all">ทุกคณะ</option>
+              <option value="engineering">คณะวิศวกรรมศาสตร์</option>
+              <option value="science">คณะวิทยาศาสตร์ประยุกต์</option>
+              <option value="it">คณะเทคโนโลยีสารสนเทศฯ</option>
+              <option value="architecture">คณะสถาปัตยกรรมฯ</option>
+              <option value="business">คณะบริหารธุรกิจฯ</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="campusFilter">วิทยาเขต</label>
+            <select id="campusFilter">
+              <option value="all">ทุกวิทยาเขต</option>
+              <option value="bangkok">กรุงเทพมหานคร</option>
+              <option value="prachin">ปราจีนบุรี</option>
+            </select>
+          </div>
+        </div>
+        <div class="filter-section">
+          <h3>รอบรับสมัคร</h3>
+          <div class="checkbox-list">
+            <label class="checkbox-row">
+              <input type="checkbox" checked> รอบที่ 1 Portfolio</label>
+              <label class="checkbox-row"><input type="checkbox"> รอบที่ 2 Quota</label>
+              <label class="checkbox-row"><input type="checkbox"> รอบที่ 3 Admission</label>
+            </div>
+          </div>
+        <div class="filter-section">
+          <button id="clearFilters" class="btn btn-secondary btn-block" type="button">ล้างตัวกรอง</button>
+        </div>
+      </aside>
+      <section>
+        <div class="result-head">
+          <div><span class="section-kicker">OPEN PROGRAMS</span>
+            <h2>หลักสูตรที่เปิดรับ</h2>
+            <p>กด “รายละเอียด” เพื่อดูเกณฑ์ก่อนเริ่มสมัคร</p>
+          </div>
+          <strong id="resultCount">6 หลักสูตร</strong>
+        </div>
+        <div class="program-list">
+          <article class="program-card">
+            <div class="program-top">
+              <div class="faculty-code">FITM</div>
+              <div class="program-copy">
+                <h3>วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมสารสนเทศและเครือข่าย</h3>
+                <p>คณะเทคโนโลยีและการจัดการอุตสาหกรรม · มจพ. ปราจีนบุรี</p>
+                <div class="meta-row"><span class="meta-tag">ปริญญาตรี</span>
+                  <span class="meta-tag">Portfolio</span>
+                  <span class="meta-tag">4 ปี</span>
+                </div>
+              </div>
+              <a class="btn btn-primary" href="application-step1.html?program=ENG-ME">สมัครสาขานี้</a>
+            </div>
+            <div class="program-bottom">
+              <div class="program-stat">
+                <small>จำนวนรับ</small>
+                <strong>45 คน</strong></div>
+                <div class="program-stat">
+                  <small>GPAX ขั้นต่ำ</small>
+                  <strong>2.75</strong></div>
+                  <div class="program-stat">
+                    <small>เอกสารเฉพาะ</small>
+                    <strong>Portfolio</strong>
+                  </div>
+                  <a class="btn btn-secondary" href="program-detail.html?program=ENG-ME">รายละเอียด</a>
+                </div>
+              </article>
+              <article class="program-card">
+                <div class="program-top">
+                  <div class="faculty-code">ENG</div>
+                  <div class="program-copy">
+                    <h3>วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์</h3>
+                    <p>คณะวิศวกรรมศาสตร์ · มจพ. กรุงเทพมหานคร</p>
+                    <div class="meta-row">
+                      <span class="meta-tag">ปริญญาตรี</span>
+                      <span class="meta-tag">Portfolio</span>
+                      <span class="meta-tag">4 ปี</span>
+                    </div>
+                  </div>
+                  <a class="btn btn-primary" href="application-step1.html?program=ENG-CE">สมัครสาขานี้</a>
+                </div>
+                <div class="program-bottom">
+                  <div class="program-stat">
+                    <small>จำนวนรับ</small>
+                    <strong>40 คน</strong>
+                  </div>
+                  <div class="program-stat">
+                    <small>GPAX ขั้นต่ำ</small>
+                    <strong>3.00</strong>
+                  </div>
+                  <div class="program-stat">
+                    <small>เอกสารเฉพาะ</small>
+                    <strong>Portfolio</strong>
+                  </div>
+                  <a class="btn btn-secondary" href="program-detail.html?program=ENG-CE">รายละเอียด</a>
+                </div>
+              </article>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+</body>
+</html>

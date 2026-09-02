@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตรวจสอบสถานะใบสมัคร | มจพ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kmutnb-theme">
+  <div class="utility-bar">
+    <div class="container utility-wrap">
+      <span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span>
+      <div class="utility-links">
+        <a href="index.html#contact">ติดต่อรับสมัคร</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรา มจพ.">
+        <span class="brand-copy">
+          <strong>ระบบรับสมัครนักศึกษาใหม่</strong>
+          <small>Application Status</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="login.html">เข้าสู่ระบบ</a>
+      </div>
+    </div>
+    <nav class="container main-nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="programs.html">หลักสูตรที่เปิดรับ</a>
+      <a href="index.html#steps">ขั้นตอนการสมัคร</a>
+      <a class="active" href="status.html">ตรวจสอบสถานะ</a>
+    </nav>
+  </header>
+  <main class="page">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">หน้าแรก</a>
+        <span>></span><span>ตรวจสอบสถานะ</span></div>
+        <section class="page-header">
+          <h1>ตรวจสอบสถานะการสมัคร</h1>
+          <p>ตรวจสอบการรับใบสมัคร เอกสาร การชำระค่าธรรมเนียม และผลการคัดเลือก</p></section>
+          <div class="dashboard-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                <h2>ผลการตรวจสอบสถานะ</h2>
+                  <p>กรอกเลขประจำตัวประชาชนที่ใช้สร้างบัญชีเพื่อเรียกดูใบสมัคร</p>
+                </div>
+              </div>
+              <div class="panel-body" id="statusResult">
+                <div class="empty-state">
+                  <strong style="display:block;color:#303640;margin-bottom:4px">ยังไม่ได้ตรวจสอบสถานะ</strong>
+                  <span>กรอกเลขประจำตัวประชาชน 13 หลัก แล้วกดตรวจสอบสถานะ</span>
+                </div>
+              </div>
+            </section>
+            <aside class="panel">
+              <div class="panel-head">
+                <div>
+                  <h3>ค้นหาใบสมัคร</h3>
+                  <p>ใช้ข้อมูลเดียวกับที่ลงทะเบียนบัญชี</p>
+                </div>
+              </div>
+              <div class="panel-body">
+                <div class="field">
+                  <label>เลขประจำตัวประชาชน <span class="required">*</span></label>
+                  <input id="statusCitizenId" type="text" inputmode="numeric" maxlength="13" pattern="[0-9]{13}" placeholder="กรอกเลขประจำตัวประชาชน 13 หลัก"></div>
+                  <button id="statusSearchBtn" class="btn btn-primary btn-block" type="button" style="margin-top:14px">ตรวจสอบสถานะ</button>
+                  <div class="notice-box" style="margin-top:14px"><strong>V5:</strong> หากสร้างบัญชีด้วยบัตรประชาชน ใช้เพียงเลขประจำตัวประชาชนในการตรวจสอบสถานะ ไม่ต้องจำเลขที่ใบสมัคร</div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </main>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบผู้สมัคร | มจพ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kmutnb-theme">
+  <div class="utility-bar">
+    <div class="container utility-wrap"><span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span>
+    <div class="utility-links">
+      <a href="index.html">กลับหน้าแรก</a>
+    </div>
+  </div>
+</div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="index.html">
+      <img class="brand-logo" src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรา มจพ.">
+      <span class="brand-copy"><strong>ระบบรับสมัครนักศึกษาใหม่</strong>
+        <small>Applicant Sign In</small>
+      </span></a>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+    <div class="auth-layout">
+      <section class="auth-info">
+        <h1>เข้าสู่ระบบเพื่อจัดการใบสมัครของคุณ</h1>
+        <p>กลับมาแก้ไขใบสมัคร อัปโหลดเอกสารที่เจ้าหน้าที่ขอเพิ่มเติม ตรวจสถานะการชำระเงิน และติดตามประกาศผล</p>
+      </section>
+      <form class="auth-form" action="index.html" method="get">
+        <h2>เข้าสู่ระบบผู้สมัคร</h2>
+        <p>หลังเข้าสู่ระบบจะกลับหน้าแรกก่อน แล้วจึงเลือกสมัครหรือเข้าศูนย์ข้อมูลผู้สมัคร</p>
+        <div class="field">
+          <label>เลขประจำตัวประชาชน / อีเมล <span class="required">*</span>
+          </label>
+        <input type="text" name="identifier" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label>รหัสผ่าน <span class="required">*</span></label>
+        <input type="password" name="password" autocomplete="current-password" required>
+      </div>
+      <div style="display:flex;justify-content:flex-end;margin-top:8px">
+        <a class="btn btn-link" href="#">ลืมรหัสผ่าน?</a></div>
+        <button class="btn btn-primary btn-block" style="margin-top:16px" type="submit">เข้าสู่ระบบ</button>
+        <div class="auth-footer">ยังไม่มีบัญชี? <a href="register.html">ลงทะเบียนผู้สมัครใหม่</a></div>
+        <div class="auth-admin-link"><a href="admin.html">เข้าสู่หน้าจำลองสำหรับเจ้าหน้าที่รับสมัคร →</a></div>
+      </form>
+    </div>
+  </div>
+</main>
+
+</body>
+</html>

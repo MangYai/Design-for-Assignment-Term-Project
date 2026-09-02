@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สร้างบัญชีผู้สมัคร | มจพ.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kmutnb-theme">
+  <div class="utility-bar">
+    <div class="container utility-wrap">
+      <span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span>
+      <div class="utility-links">
+        <a href="index.html">กลับหน้าแรก</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="https://www.kmutnb.ac.th/getattachment/about/symbols/logo_kmutnb-%286%29.png.aspx?height=246&width=250" alt="ตรา มจพ.">
+        <span class="brand-copy">
+          <strong>ระบบรับสมัครนักศึกษาใหม่</strong>
+          <small>Applicant Account Registration</small>
+        </span>
+      </a>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+      <div class="auth-layout">
+        <section class="auth-info">
+          <h1>สร้างบัญชีผู้สมัครก่อนเริ่มยื่นใบสมัคร</h1>
+          <p>บัญชีนี้ใช้สำหรับบันทึกใบสมัคร แก้ไขข้อมูล อัปโหลดเอกสาร และติดตามสถานะตลอดกระบวนการรับสมัคร</p>
+        </section>
+        <form class="auth-form" action="index.html" method="get">
+          <h2>ลงทะเบียนผู้สมัครใหม่</h2>
+          <p>สร้างบัญชีผู้สมัครก่อน เมื่อสำเร็จระบบจะกลับหน้าแรกและยังไม่สร้างใบสมัครจนกว่าคุณจะเลือกหลักสูตร</p>
+          <div class="field">
+            <label>เลขประจำตัวประชาชน 
+              <span class="required">*</span>
+            </label>
+            <input type="text" name="citizenId" inputmode="numeric" maxlength="13" pattern="[0-9]{13}" title="กรุณากรอกเลขประจำตัวประชาชน 13 หลัก" required>
+          </div>
+          <div class="field">
+            <label>
+              ชื่อ <span class="required">*</span>
+            </label>
+            <input type="text" name="firstName" required>
+          </div>
+          <div class="field">
+            <label>
+              นามสกุล <span class="required">*</span>
+            </label>
+            <input type="text" name="lastName" required>
+          </div>
+          <div class="field">
+            <label>
+              อีเมล <span class="required">*</span>
+            </label>
+            <input type="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label>
+              รหัสผ่าน <span class="required">*</span>
+            </label>
+            <input type="password" name="password" minlength="6" autocomplete="new-password" required>
+          </div>
+          <label class="checkbox-row" style="margin-top:14px">
+            <input type="checkbox" required><span>ยอมรับข้อตกลงและเงื่อนไขการใช้งานระบบรับสมัคร</span>
+          </label>
+          <button class="btn btn-primary btn-block" style="margin-top:18px" type="submit">
+            สร้างบัญชีและเข้าสู่ระบบ
+          </button>
+          <div class="auth-footer">
+            มีบัญชีอยู่แล้ว? 
+            <a href="login.html">เข้าสู่ระบบ</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
